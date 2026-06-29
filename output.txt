@@ -1,0 +1,150 @@
+
+Namaskar,Welcome to SBI BANK..........!!
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+1
+enter name kd   #enter details for account creation
+enter your moble number 8309310053
+Enter gender male
+enter city kurnool
+enter starting balance 200000
+enter the pin 9876
+Account created successfully with account number  1041    #account created and account number assigned
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+2       # already have an account and trying to perform manipulations[deposit,withdraw,---]
+enter Your account number1041
+enter your pin1123         # if account number and pin is correct then gives access to manipulations else no
+OOPS!...Account deosnt exist with account number 1041
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+2
+enter Your account number1041
+enter your pin9876
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+1
+customer name kd 
+Mobile number 8309310053 
+
+your current bank balane is rupees 200000
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+9   # if we enter options other than 1 to 7 shows invalid
+please enter valid option 
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+2
+enter amount to deposit 2000
+₹ 2000 deposited successfully
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+3
+enter amount to withdraw 2000
+₹ 2000 successfully withdrawed
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+5
+checkbalance ==> 0
+deposit ==> 2000
+deposit ==> 2000
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+7
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+3
+Enter sender details
+enter sender account number1041
+enter sender pin number9876
+enter sender name kd
+enter amount10000
+Enter reciever details
+enter receiver account number1033
+enter reciever name eeranna
+Transaction successfull
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+2
+enter Your account number1041
+enter your pin9876
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+1
+customer name kd 
+Mobile number 8309310053 
+
+your current bank balane is rupees 190000
+kindly choose the service
+1.check balance
+2.deposit
+3.withdraw
+4.Help
+5.mini statement
+6.change pin
+7.exit
+7
+chooose an option
+1.create an account
+ 2.already have an account
+3.Trasnfer amount
+4.exit 
+4
+Thank You .........visit Again
